@@ -26,11 +26,24 @@ Il materiale cambia con le tecnologie disponibili: il sito interattivo negli ann
 **Descrizione:** sito di net art con cui Lillemon espone a livello internazionale, che raccoglie opere interattive tra ritratto, disegno animato, testo poetico e paesaggio sonoro.[^6][^4] La scheda di net-art.org cita tra i lavori *The Doorman [passing]*, *A is for Apple*, *Dreamlines* e *LOVE*;[^6] l'archivio del sito resta consultabile sul dominio dell'artista. Nel luglio 2006 la galleria online Servicio Ejecutivo gli dedica una mostra sul web, segnalata da Rhizome.[^3] Dal sito nasce anche *l'Orchestre de Oculart*, progetto musicale collettivo eseguito dal vivo nel 2005.[^4]
 **Lettura critica:** la biografia per Reasons to Be Creative (2008) descrive le opere come «dipinti elettronici iper-stilizzati» che fondono i procedimenti tradizionali della pittura con le possibilità del computer;[^4] Rhizome sottolinea l'immaginario vittoriano, psichedelico e grottesco.[^3]
 
-**Approfondimento:** [geoffreylillemon.com — archivio di Oculart](http://www.geoffreylillemon.com/OculartArchive/)
+Oggi la piattaforma è online come *OCULARTV2*, una serie di opere di net art in cui personaggi algoritmici si esibiscono in ambienti digitali in tempo reale, costruiti con WebGL e sistemi generativi: ogni pezzo gira dal vivo nel browser e produce musica, movimento ed eventi visivi con procedure di calcolo invece che con media fissati. La pagina del progetto lo presenta come la continuazione di un impegno con la net art che tratta internet non come canale di distribuzione ma come medium dell'opera.[^26]
 
-### Psychedelic Facial Expressions (2010)
+![Oculart, Harp Siesta — schermata della pagina archiviata dall'Internet Archive nel 2004, con il file Flash eseguito dall'emulatore Ruffle](immagini/geoffrey-lillemon/oculart-harp-siesta.jpg)
+![Oculart, Diamond Monsoon — schermata della pagina archiviata dall'Internet Archive nel 2004](immagini/geoffrey-lillemon/oculart-diamond-monsoon.jpg)
+![Oculart, Pigalle — schermata della pagina archiviata dall'Internet Archive nel 2005](immagini/geoffrey-lillemon/oculart-pigalle.jpg)
+![OCULARTV2 — immagine di copertina del sito oculart.com](immagini/geoffrey-lillemon/oculartv2.jpg)
+
+**Approfondimento:** [geoffreylillemon.com — archivio di Oculart](http://www.geoffreylillemon.com/OculartArchive/) · [oculart.com — OCULARTV2](https://www.oculart.com/)
+
+### Psychedelic Facial Expressions (2010) e Remixing a Classical Cartoon, Stedelijk Museum
 **Temi:** `corpo-post-umano`
-**Descrizione:** opera digitale conservata nella collezione dello Stedelijk Museum di Amsterdam (numero di inventario 2016.1.0658), acquistata nel 2016 insieme al MOTI di Breda con il sostegno del Tijl Aankoop Fonds e di un donatore privato. La scheda del museo la classifica nella categoria «altro» e non ne pubblica immagini.[^12] Altri dati sull'opera (formato, durata, modalità di presentazione) non risultano dalle fonti consultate.
+**Descrizione:** *Psychedelic Facial Expressions* è un'opera digitale conservata nella collezione dello Stedelijk Museum di Amsterdam (numero di inventario 2016.1.0658), acquistata nel 2016 insieme al MOTI di Breda con il sostegno del Tijl Aankoop Fonds e di un donatore privato. La scheda del museo la classifica nella categoria «altro» e non ne pubblica immagini.[^12] La pagina dell'artista presenta l'acquisizione come composta da due opere, *Psychedelic Facial Expressions* e *Remixing a Classical Cartoon*, e ne mostra le immagini: teste digitali con capigliature simulate su dischi di colore pieno nella prima, un personaggio dei cartoni animati classici che si scioglie in una materia a strisce nella seconda.[^27] Altri dati sulle opere (formato, durata, modalità di presentazione) non risultano dalle fonti consultate.
+
+![Psychedelic Facial Expressions (2010) — dal sito dell'artista](immagini/geoffrey-lillemon/psychedelic-facial-expressions.jpg)
+![Remixing a Classical Cartoon — fotogramma, dal sito dell'artista](immagini/geoffrey-lillemon/remixing-a-classical-cartoon-01.jpg)
+![Remixing a Classical Cartoon — immagine di prova, dal sito dell'artista](immagini/geoffrey-lillemon/remixing-a-classical-cartoon-02.jpg)
+
+**Approfondimento:** [commercial.geoffreylillemon.com — Stedelijk Museum](https://commercial.geoffreylillemon.com/STEDELIJK-MUSEUM)
 
 ### Bernhard Willhelm, collezione donna primavera/estate 2013 (2012)
 **Temi:** `economia-della-bellezza-e-pubblicita` `realismo-sintetico`
@@ -38,6 +51,9 @@ Il materiale cambia con le tecnologie disponibili: il sito interattivo negli ann
 **Lettura critica:** su *It's Nice That* (6 novembre 2012) James Cartwright descrive «banshee cromate» che si agitano su set sgargianti e scrive che il trattamento porta la collezione «nel territorio del surreale».[^13]
 
 ![Bernhard Willhelm SS13 — look animato](immagini/geoffrey-lillemon/bernhard-willhelm-ss13.gif)
+![Bernhard Willhelm SS13 — GIF animata, dal sito dell'artista](immagini/geoffrey-lillemon/bernhard-willhelm-ss13-02.gif)
+![Bernhard Willhelm SS13 — GIF animata, dal sito dell'artista](immagini/geoffrey-lillemon/bernhard-willhelm-ss13-03.gif)
+![Bernhard Willhelm SS13 — GIF animata, dal sito dell'artista](immagini/geoffrey-lillemon/bernhard-willhelm-ss13-04.gif)
 
 **Video:** [Twelv Magazine — "Digital Artist Geoffrey Lillemon Emotes Bernhard Willhelm S/S2013"](https://twelvny.com/fashion/digital-artist-geoffrey-lillemon-emotes-bernhard-willhelm-ss2013)
 
@@ -45,19 +61,32 @@ Il materiale cambia con le tecnologie disponibili: il sito interattivo negli ann
 
 ### Visual per il Bangerz Tour di Miley Cyrus (2014)
 **Temi:** `visual-live-e-vjing` `corpo-post-umano`
-**Descrizione:** animazioni per gli schermi del tour di Miley Cyrus legato all'album *Bangerz*, realizzate con la regista e coreografa statunitense Diane Martel. *Neue Luxury* ricorda tra le immagini la testa della cantante montata sul corpo di un pollo spennato, con occhi finti e uova.[^2] In un'intervista a *Flaunt* Martel cita Lillemon tra i collaboratori con cui ha appena lavorato e dice che da quel progetto i due hanno formato una coppia di regia, CGPP.[^15]
+**Descrizione:** animazioni per gli schermi del tour di Miley Cyrus legato all'album *Bangerz*, realizzate con la regista e coreografa statunitense Diane Martel. *Neue Luxury* ricorda tra le immagini la testa della cantante montata sul corpo di un pollo spennato, con occhi finti e uova.[^2] In un'intervista a *Flaunt* Martel cita Lillemon tra i collaboratori con cui ha appena lavorato e dice che da quel progetto i due hanno formato una coppia di regia, CGPP.[^15] La pagina dell'artista elenca tra i collaboratori del tour Diane Martel, Ben Jones, Weirdcore, John K, la scenografa Es Devlin, lo studio Logan e Realexis.[^28]
+
+![Bangerz Tour — il volto di Miley Cyrus animato sullo schermo del palco, dal sito dell'artista](immagini/geoffrey-lillemon/bangerz-tour-01.jpg)
+![Bangerz Tour — il volto animato sullo schermo durante il concerto, dal sito dell'artista](immagini/geoffrey-lillemon/bangerz-tour-02.jpg)
+![Bangerz Tour — la bocca dello schermo come ingresso della scena, dal sito dell'artista](immagini/geoffrey-lillemon/bangerz-tour-03.jpg)
+
+**Video:** [Bangerz Tour — Video6 — Jet Ski Interstitial (Vimeo, 1'52")](https://vimeo.com/450551016)
+
+**Approfondimento:** [commercial.geoffreylillemon.com — Miley Cyrus Bangerz Tour](https://commercial.geoffreylillemon.com/MILEY-CYRUS-BANGERZ-TOUR)
 
 ### Opere per il MOTI di Breda: The Nail Polish Inferno e MOTI VR
 **Temi:** `architettura-e-citta` `patrimonio-e-scansione`
-**Descrizione:** *The Nail Polish Inferno* è un'opera in realtà virtuale, da vedere con il visore Oculus Rift, presentata in una mostra collettiva al MOTI, il Museum of the Image di Breda.[^2] *MOTI VR* è un'opera commissionata dallo stesso museo per la sua collezione: una struttura architettonica virtuale in cui immagini e oggetti diventano i mattoni di un nuovo museo, che permette al MOTI di esistere anche oltre le sue mura. Lillemon ne ha curato direzione artistica, progettazione e oggetti.[^16] Le fonti consultate non indicano l'anno delle due opere.
+**Descrizione:** *The Nail Polish Inferno* è un'opera in realtà virtuale, da vedere con il visore Oculus Rift, presentata in una mostra collettiva al MOTI, il Museum of the Image di Breda.[^2] *MOTI VR* è un'opera commissionata dallo stesso museo per la sua collezione: una struttura architettonica virtuale in cui immagini e oggetti diventano i mattoni di un nuovo museo, che permette al MOTI di esistere anche oltre le sue mura. Lillemon ne ha curato direzione artistica, progettazione e oggetti.[^16] Le fonti consultate non indicano l'anno delle due opere. Le immagini qui sotto sono tutte di *MOTI VR*: per *The Nail Polish Inferno* non è stata trovata alcuna immagine.
 **Lettura critica:** la pagina dell'opera presenta *MOTI VR* come una messa in discussione del concetto stesso di museo e del modo di raccontare la cultura visiva.[^16]
+
+![MOTI VR — «Branded City», ambiente virtuale, dal sito dell'artista](immagini/geoffrey-lillemon/moti-vr-01.jpg)
+![MOTI VR — il supermercato, ambiente virtuale, dal sito dell'artista](immagini/geoffrey-lillemon/moti-vr-02.jpg)
+![MOTI VR — ambiente con emoji e schermi, dal sito dell'artista](immagini/geoffrey-lillemon/moti-vr-03.jpg)
+![MOTI VR — la postazione con visore al MOTI di Breda (foto Lewensztain Photography), dal sito dell'artista](immagini/geoffrey-lillemon/moti-vr-installazione.jpg)
 
 **Approfondimento:** [commercial.geoffreylillemon.com — MOTI VR](https://commercial.geoffreylillemon.com/MOTI)
 
 ### Department of New Realities, Wieden+Kennedy Amsterdam (dal 2016)
 **Temi:** `economia-della-bellezza-e-pubblicita` `performance-nei-mondi-virtuali`
 Progetti diretti da Lillemon e Anita Fontaine nel dipartimento di Wieden+Kennedy Amsterdam dedicato alle «nuove realtà», tra opere autonome e lavori per clienti:
-- ***Bitmap Banshees***: gioco thriller in realtà virtuale, definito da *The Next Web* «techno-glitter», ambientato in una Amsterdam distopica del futuro.[^10]
+- ***Bitmap Banshees***: gioco thriller in realtà virtuale, definito da *The Next Web* «techno-glitter», ambientato in una Amsterdam distopica del futuro.[^10] La pagina dell'artista lo presenta come un'installazione di gioco in realtà virtuale; le immagini mostrano una bicicletta da cui si guida il gioco con il visore e i personaggi in CGI.[^29]
 - ***LAVA***: esperienza in realtà aumentata che usa il riconoscimento dell'audio per trasformare un giradischi o l'ambiente circostante in un giardino di sculture psichedeliche, «musica che si può vedere».[^10][^17] La biografia ufficiale la presenta come il primo brevetto di Wieden+Kennedy.[^1]
 - ***Senseless Fairytale***: rielaborazione in realtà virtuale di una fiaba classica per bambini, progetto autonomo presentato al festival Cinekid di Amsterdam.[^9]
 - ***Paraíso Secreto***: esperienza immersiva per la birra Corona a Città del Messico.[^9][^10]
@@ -65,14 +94,26 @@ Progetti diretti da Lillemon e Anita Fontaine nel dipartimento di Wieden+Kennedy
 
 Nel talk per Awwwards (2019) Lillemon presenta come progetto in sviluppo delle «capsule» completamente sensoriali, che controllano odori, stimoli tattili e ambiente a scopo di benessere.[^17]
 
+![Bitmap Banshees — la bicicletta con visore e una scena del gioco, dal sito dell'artista](immagini/geoffrey-lillemon/bitmap-banshees-01.jpg)
+![Bitmap Banshees — personaggio in CGI, dal sito dell'artista](immagini/geoffrey-lillemon/bitmap-banshees-02.jpg)
+![Bitmap Banshees — personaggio in CGI, dal sito dell'artista](immagini/geoffrey-lillemon/bitmap-banshees-03.jpg)
+![Bitmap Banshees — personaggio in CGI, dal sito dell'artista](immagini/geoffrey-lillemon/bitmap-banshees-04.jpg)
+
 **Video:** [Redefining Reality — Geoffrey Lillemon, talk per Awwwards Amsterdam (2019, 24'55")](https://www.youtube.com/watch?v=AUuTjsbNvpk)
+
+**Approfondimento:** [commercial.geoffreylillemon.com — Bitmap Banshees](https://commercial.geoffreylillemon.com/BITMAP-BANSHEES)
 
 ### Space Cowboy, NFT per Highsnobiety e Moon Boot (2022)
 **Temi:** `finanza-blockchain-dao` `economia-della-bellezza-e-pubblicita`
 **Descrizione:** tre animazioni in edizione unica (NFT) commissionate da *Highsnobiety* e dal marchio di calzature Moon Boot, realizzate con l'animatore Blemoine e il sound designer Werkanzee: un cowboy surrealista e i suoi cavalli sulla Luna, con ai piedi i Moon Boot, su fondo bianco invece del nero dello spazio. Ogni opera è stata messa all'asta per 24 ore sulla piattaforma SuperRare a partire da 0,025 ETH, il 24 gennaio 2022.[^18]
 **Lettura critica:** nell'articolo di *Highsnobiety* (Lia McGarrigle, 21 gennaio 2022) l'assurdo è indicato come il tratto che unisce il suo lavoro; Lillemon lo descrive come una reazione alla «cultura dello sguardo fugace» (*glimpse culture*) dei social media, con un elemento di cattivo gusto voluto perché le immagini vengano notate. Nella stessa intervista ricorda che prima degli NFT l'arte digitale non era vendibile.[^18]
 
-**Approfondimento:** [Highsnobiety — "Geoffrey Lillemon's NFTs Are a Reaction To Scroll Culture"](https://www.highsnobiety.com/p/geoffrey-lillemon-nft/)
+![Space Cowboy — il cowboy a cavallo sulla Luna, fotogramma, dal sito dell'artista](immagini/geoffrey-lillemon/space-cowboy-01.jpg)
+![Space Cowboy — il lazo tra le stelle, fotogramma, dal sito dell'artista](immagini/geoffrey-lillemon/space-cowboy-02.jpg)
+![Space Cowboy — il tiro alla fune con i cavalli, dal sito dell'artista](immagini/geoffrey-lillemon/space-cowboy-03.jpg)
+![Space Cowboy — il sogno accanto al fuoco, fotogramma, dal sito dell'artista](immagini/geoffrey-lillemon/space-cowboy-04.jpg)
+
+**Approfondimento:** [Highsnobiety — "Geoffrey Lillemon's NFTs Are a Reaction To Scroll Culture"](https://www.highsnobiety.com/p/geoffrey-lillemon-nft/) · [commercial.geoffreylillemon.com — Highsnobiety x Moonboots](https://commercial.geoffreylillemon.com/HIGHSNOBIETY-X-MOONBOOTS)
 
 ### Simulation in Blue (2025)
 **Temi:** `vita-artificiale-e-simulazione` `performance-audiovisiva`
@@ -80,6 +121,10 @@ Nel talk per Awwwards (2019) Lillemon presenta come progetto in sviluppo delle �
 **Lettura critica:** nell'intervista del Nxt Museum Lillemon spiega che l'opera è una performance costruita interamente in digitale, e per questo esposta in un museo invece che su un palco, con l'obiettivo che il pubblico esca con la sensazione di aver assistito a un vero concerto.[^19]
 
 ![Simulation in Blue — veduta dell'installazione, Nxt Museum](immagini/geoffrey-lillemon/simulation-in-blue.png)
+![Simulation in Blue — la band simulata, fotogramma, dal sito dell'artista](immagini/geoffrey-lillemon/simulation-in-blue-02.jpg)
+![Simulation in Blue — la proiezione in sala, fotogramma, dal sito dell'artista](immagini/geoffrey-lillemon/simulation-in-blue-03.jpg)
+
+**Video:** [Geoffrey Lillemon — Simulation in Blue (YouTube, canale dell'artista)](https://www.youtube.com/watch?v=eAcY1wyxF0c)
 
 **Approfondimento:** [commercial.geoffreylillemon.com — Nxt Museum: Simulation in Blue](https://commercial.geoffreylillemon.com/NXT-MUSEUM-SIMULATION-IN-BLUE)
 
@@ -118,7 +163,9 @@ Nel talk per Awwwards (2019) Lillemon presenta come progetto in sviluppo delle �
 - [Alan Warburton — *Goodbye Uncanny Valley* (2017)](https://alanwarburton.co.uk/goodbye-uncanny-valley)
 
 ## Crediti delle immagini
-- *Bernhard Willhelm SS13* e *Simulation in Blue* — dal sito dell'artista, [commercial.geoffreylillemon.com](https://commercial.geoffreylillemon.com)
+- *Bernhard Willhelm SS13*, *Psychedelic Facial Expressions*, *Remixing a Classical Cartoon*, *Bangerz Tour*, *MOTI VR*, *Bitmap Banshees*, *Space Cowboy*, *Simulation in Blue* — dalle pagine delle opere sul sito dell'artista, [commercial.geoffreylillemon.com](https://commercial.geoffreylillemon.com). La fotografia dell'installazione di *MOTI VR* è di Lewensztain Photography (firma sull'immagine).
+- *OCULARTV2* — immagine di copertina di [oculart.com](https://www.oculart.com/).
+- *Harp Siesta*, *Diamond Monsoon*, *Pigalle* — schermate delle pagine di Oculart conservate dall'Internet Archive (catture del 2 aprile 2004, 3 agosto 2004, 26 novembre 2005), con i file Flash originali eseguiti dall'emulatore Ruffle della Wayback Machine.
 
 [^1]: Geoffrey Lillemon, «Biography», sito dell'artista. [link](https://commercial.geoffreylillemon.com/BIOGRAPHY)
 
@@ -169,3 +216,11 @@ Nel talk per Awwwards (2019) Lillemon presenta come progetto in sviluppo delle �
 [^24]: Upstream Gallery, «Geoffrey Lillemon», pagina dell'artista e mostra *Shifting Optics II*, 20 marzo - 25 aprile 2015. [link](https://www.upstreamgallery.nl/artists/43/geoffrey-lillemon)
 
 [^25]: Geoffrey Lillemon, «Bernhard Willhelm SS13», sito dell'artista. [link](https://commercial.geoffreylillemon.com/BERNHARD-WILLHELM-SS13)
+
+[^26]: Geoffrey Lillemon, «OCULARTV2», sito dell'artista. [link](https://commercial.geoffreylillemon.com/OCULARTV2)
+
+[^27]: Geoffrey Lillemon, «Stedelijk Museum», sito dell'artista. [link](https://commercial.geoffreylillemon.com/STEDELIJK-MUSEUM)
+
+[^28]: Geoffrey Lillemon, «Miley Cyrus Bangerz Tour», sito dell'artista. [link](https://commercial.geoffreylillemon.com/MILEY-CYRUS-BANGERZ-TOUR)
+
+[^29]: Geoffrey Lillemon, «Bitmap Banshees», sito dell'artista. [link](https://commercial.geoffreylillemon.com/BITMAP-BANSHEES)
