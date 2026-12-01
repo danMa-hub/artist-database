@@ -19,18 +19,27 @@ Bennani lavora con video, scultura, installazione multimediale, disegno e social
 **Temi:** `paesaggio-e-territorio`
 **Descrizione:** mostra alla galleria SIGNAL con video, disegni e sculture. Nell'installazione scultorea Bennani usa la sabbia per richiamare l'estrazione di sabbia nella sua regione d'origine.[^2]
 
+![Gradual Kingdom (2015): venditore di fichi d'India a un mercato](immagini/meriem-bennani/gradual-kingdom.jpg)
+
 ### Fardaous Funjab (dal 2015)
 **Corso:** `TAD-DCV` `TAD-AVM`
 **Temi:** `economia-della-bellezza-e-pubblicita`
 **Descrizione:** satira di un reality televisivo, il cui primo episodio è del 2015, che segue una stilista immaginaria di hijab, i «funjab» («fun hijab»).[^6] Wikipedia la descrive come un finto reality itinerante, con modelli assurdi come un hijab fatto con un cesto di palline da tennis o a forma di torta nuziale a più piani.[^2]
 
+![Fardaous Funjab, «Your Year»: collage di volti con hijab e copricapi](immagini/meriem-bennani/fardaous-funjab.jpg)
+
 ### FLY (2016)
 **Corso:** `TAD-AVM`
 **Descrizione:** commissionata come esperienza video immersiva per la prima mostra personale dell'artista al MoMA PS1 (2016), dove un mosaico di proiettori imitava la struttura dell'occhio composto di una mosca. La versione a canale singolo (17'33") è una successione di sequenze girate a Rabat, città natale dell'artista: interviste a parenti, un mercato all'aperto, un matrimonio, in cui la musica tradizionale è sostituita da *The Grid* di Philip Glass. Fa da guida una mosca animata, che si ferma a cantare una versione distorta di *Kiss It Better* di Rihanna.[^6][^2] L'opera è nella collezione della Kadist Foundation.[^6]
 
+![FLY al MoMA PS1 (2016): sala con proiezioni su pareti e schermi curvi. Foto: Nicole Disser](immagini/meriem-bennani/fly-01.jpg)
+![FLY al MoMA PS1 (2016): la mosca animata sulle immagini di un banco del mercato. Foto: Nicole Disser](immagini/meriem-bennani/fly-02.jpg)
+
 ### Siham & Hafida (2017)
 **Corso:** `TAD-AVM`
 **Descrizione:** installazione video a più canali, presentata al Kitchen di New York, su due cantanti marocchine di chikha, in cui le riprese dell'artista si alternano a manipolazioni digitali e animazioni.[^2] Art21 la descrive come un'installazione di proiezioni su sei schermi.[^1] L'opera è nella collezione del Whitney.[^4]
+
+![Siham & Hafida, veduta d'installazione: proiezioni di riprese sul mare e pubblico seduto](immagini/meriem-bennani/siham-hafida.jpg)
 
 ### Life on the CAPS (trilogia, 2018-2022)
 **Corso:** `TAD-AVM` `TAD-DCV`
@@ -48,6 +57,9 @@ Bennani lavora con video, scultura, installazione multimediale, disegno e social
 
 ![Party on the CAPS, veduta d'installazione con schermi e neon](immagini/meriem-bennani/party-on-the-caps-01.png)
 ![CAPS, veduta d'installazione con le pareti di proiezione: a sinistra Fiona, il coccodrillo](immagini/meriem-bennani/bennani-caps-trilogy.jpg)
+![Guided Tour of a Spill (CAPS Interlude), veduta d'installazione da François Ghebaly, Los Angeles (2021)](immagini/meriem-bennani/guided-tour-of-a-spill.jpg)
+![Life on the CAPS (2022), il titolo del film](immagini/meriem-bennani/life-on-the-caps-2022-01.jpg)
+![Life on the CAPS (2022), fotogramma](immagini/meriem-bennani/life-on-the-caps-2022-02.jpg)
 
 ### Mission Teens: French School in Morocco (2019)
 **Corso:** `TAD-AVM`
@@ -82,6 +94,8 @@ Bennani lavora con video, scultura, installazione multimediale, disegno e social
 *For Aicha* (2024) è il primo lungometraggio narrativo di Bennani e Barki. Secondo Lumi Tan (*CURA*, 2024) intreccia due storie con protagonisti due sciacalli di 35 anni: la regista Bouchra (voce di Bennani), che da New York scrive una sceneggiatura e telefona alla madre Aicha, cardiologa; e la Bouchra della finzione (voce di Fatim-Zahra Alami), in visita alla famiglia a Casablanca, dove la madre è pittrice. Entrambe le storie ruotano attorno alla tensione per l'omosessualità di Bouchra, dichiarata alla famiglia con una lettera; le telefonate ricalcano quelle reali dell'artista con sua madre. Il film si apre su un programma radiofonico con le telefonate degli ascoltatori, *Khoui Qelbek* («Che cos'hai nel cuore?»).[^22] Presentato come il primo lungometraggio d'animazione prodotto in Marocco, è uscito in una versione rimontata con il titolo *Bouchra*, presentata in prima al Toronto International Film Festival il 5 settembre 2025.[^2][^19] Il film, semi-autobiografico, è parlato in arabo marocchino, francese e inglese, finanziato dalla Fondazione Prada e realizzato da un gruppo di meno di venti persone tra Marocco, Italia e Stati Uniti, con tecniche di animazione artigianali in Blender.[^19]
 
 ![For My Best Family — veduta della mostra. Foto: Delfino Sisto Legnani - DSL Studio](immagini/meriem-bennani/for-my-best-family.jpg)
+![Sole Crushing alla Fondazione Prada, Milano (2024-25): le infradito montate su aste](immagini/meriem-bennani/sole-crushing-milano.jpg)
+![Sole crushing a Lafayette Anticipations, Parigi (2025-26): le infradito su un'impalcatura di legno](immagini/meriem-bennani/sole-crushing-parigi.jpg)
 
 ## Interviste e talk
 - [Art21, New York Close Up — «Meriem Bennani: In Between Languages»](https://art21.org/watch/new-york-close-up/meriem-bennani-in-between-languages/)
@@ -112,6 +126,12 @@ Bennani lavora con video, scultura, installazione multimediale, disegno e social
 - *Life on the CAPS*, seconda veduta d'installazione con Fiona — sede, anno e autore della foto [verificare].
 - *2 Lizards*, fotogramma — The Vega Foundation, pagina dell'opera; © Meriem Bennani e Orian Barki.
 - *For My Best Family*, veduta della mostra — foto di Delfino Sisto Legnani - DSL Studio, courtesy Fondazione Prada.
+- *Gradual Kingdom*; *Fardaous Funjab*, «Your Year» — Art21, [pagina dell'artista](https://art21.org/artist/meriem-bennani/).
+- *FLY* al MoMA PS1, due vedute — foto di Nicole Disser, *Bedford + Bowery*, [luglio 2016](https://bedfordandbowery.com/2016/07/meriem-bennanis-fly-at-ps1-will-leave-you-feeling-buzzed-2/).
+- *Siham & Hafida*, veduta d'installazione — Whitney Museum of American Art, [scheda della collezione](https://whitney.org/collection/works/59759).
+- *Guided Tour of a Spill*, veduta d'installazione — François Ghebaly, [pagina della mostra](https://ghebaly.com/exhibitions/meriem-bennani-guided-tour-of-a-spill/).
+- *Life on the CAPS* (2022), titolo — The Renaissance Society, [pagina della mostra](https://renaissancesociety.org/exhibitions/546/meriem-bennani-life-on-the-caps/); fotogramma — François Ghebaly, [pagina dell'artista](https://ghebaly.com/artists/meriem-bennani/).
+- *Sole Crushing* alla Fondazione Prada — Sadie Coles HQ, [pagina dell'opera](https://www.sadiecoles.com/artworks/meriem-bennani/sole-crushing-2); a Lafayette Anticipations — [pagina della mostra](https://www.lafayetteanticipations.com/en/exposition/meriem-bennani).
 
 [^1]: Art21, pagina dell'artista. [link](https://art21.org/artist/meriem-bennani/)
 
