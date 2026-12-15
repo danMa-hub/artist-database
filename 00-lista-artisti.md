@@ -214,6 +214,7 @@ Schede parziali, scritte da fonti web: vedi la riga **Stato** di ciascuna.
 - [Bi Gan](bi-gan.md) — cinema d'autore
 - [Ana Vaz](ana-vaz.md) — cinema sperimentale
 - [Emmanuel Van der Auwera](emmanuel-van-der-auwera.md) — video e installazione
+- [John Menick](john-menick.md) — video, animazione e scrittura (aggiunto il 15 dicembre 2026)
 - [Chris Zhongtian Yuan](chris-zhongtian-yuan.md) — video
 - [Hannah Black](hannah-black.md) — video e scrittura
 - [Juliana Huxtable](juliana-huxtable.md) — performance e scrittura
