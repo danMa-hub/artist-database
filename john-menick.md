@@ -69,6 +69,8 @@ Dal 2020 le opere sono narrate da voci di macchina, secondo le descrizioni dell'
 ![Telharmonium (2025), Holyoke ripresa dall'alto con falsi colori (sito dell'artista)](immagini/john-menick/telharmonium-14.jpg)
 ![Telharmonium (2025), Holyoke ripresa dall'alto con falsi colori (sito dell'artista)](immagini/john-menick/telharmonium-20.jpg)
 
+**Video:** [Telharmonium (2025), estratto di un minuto pubblicato su Instagram dall'account ex.wiish come «Generative score for John Menick's new film & installation, Telharmonium» (partitura generativa per il nuovo film e installazione di John Menick, *Telharmonium*), in occasione di Artissima 2025](https://www.instagram.com/reel/DQM7t38CZyU/)
+
 ### Haunting (2020)
 **Corso:** `TAD-AVM`
 **Temi:** `copia-e-autenticita`
